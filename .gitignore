@@ -1,0 +1,23 @@
+*.iml
+.gradle/
+.kotlin/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+/.idea/
+.claude/
+
+# Local machine / secrets -- never commit
+local.properties
+keystore.properties
+*.jks
+*.keystore
+/keys/
+hs_err_pid*.log
+
+# Build outputs
+*.apk
+*.aab
+*.apk.quarantined

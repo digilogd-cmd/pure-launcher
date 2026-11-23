@@ -1,0 +1,9 @@
+* text=auto
+
+# Shell scripts must stay LF or they break on macOS/Linux; Windows batch files stay CRLF.
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+*.jar binary
+*.png binary
