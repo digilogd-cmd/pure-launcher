@@ -14,7 +14,9 @@ against the source. The published (Korean) privacy policy is at
 | Contacts, SMS, storage, camera, microphone | Never | No such permissions are declared | `AndroidManifest.xml` |
 | Device or advertising identifiers | Never | Nothing reads them | — |
 
-Declared permissions: `INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_COARSE_LOCATION`.
+Declared permissions: `INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_COARSE_LOCATION`, and
+`com.android.alarm.permission.SET_ALARM` (a normal permission some OEM clock apps require before
+they let you open them from the home-screen clock — PURE never creates or edits alarms).
 
 ## 2. What PURE stores on the device
 

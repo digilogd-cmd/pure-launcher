@@ -8,6 +8,10 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
+    <!-- Samsung (and some other OEM) clock apps refuse ACTION_SHOW_ALARMS without this. Normal
+         permission: granted at install, no user prompt. PURE never creates or edits alarms. -->
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+
     <!-- Launcher package visibility query -->
     <queries>
         <intent>
